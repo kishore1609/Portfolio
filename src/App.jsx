@@ -18,11 +18,11 @@ function App() {
 
       <About />
 
-      <Education />
-
       <Skills />
 
       <Projects />
+
+      <Education />
 
       <Contact />
 
