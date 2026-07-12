@@ -1,0 +1,157 @@
+.about {
+    background: #000;
+    color: #fff;
+    padding: 100px 8%;
+}
+
+/* ================= Heading ================= */
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.about-heading h2 {
+    font-size: 52px;
+    font-weight: 700;
+}
+
+.about-heading span {
+    color: #fff;
+}
+
+.line {
+    width: 80px;
+    height: 3px;
+    background: #fff;
+    margin: 15px auto 0;
+    border-radius: 20px;
+}
+
+/* ================= Layout ================= */
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+/* ================= Image ================= */
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 350px;
+    height: 350px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+
+    border: 3px solid #333;
+
+    transition: 0.4s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.03);
+    border-color: #fff;
+}
+
+/* ================= Content ================= */
+
+.about-content {
+    flex: 1;
+    max-width: 650px;
+}
+
+.about-content p {
+    color: #cfcfcf;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+    text-align: justify;
+}
+
+.about-content strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 992px) {
+
+    .about {
+        padding: 80px 6%;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .about-content p {
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .about-heading h2 {
+        font-size: 42px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 70px 5%;
+    }
+
+    .about-heading h2 {
+        font-size: 36px;
+    }
+
+    .about-image img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-heading h2 {
+        font-size: 30px;
+    }
+
+    .about-image img {
+        width: 210px;
+        height: 210px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+}

@@ -1,0 +1,162 @@
+/* ================= Navbar ================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(255,255,255,.08);
+
+    z-index: 1000;
+}
+
+/* ================= Logo ================= */
+
+.logo h2 {
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* ================= Navigation ================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+/* ================= Button ================= */
+
+.talk-btn {
+    padding: 12px 25px;
+
+    border-radius: 30px;
+
+    background: white;
+    color: black;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.talk-btn:hover {
+    background: #dcdcdc;
+}
+
+/* ================= Menu Icon ================= */
+
+.menu-icon {
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ================= Mobile ================= */
+
+@media(max-width:768px){
+
+.menu-icon{
+    display:block;
+    z-index:1100;
+}
+
+.talk-btn{
+    display:none;
+}
+
+.nav{
+
+    position:fixed;
+
+    top:0;
+    right:-100%;
+
+    width:260px;
+    height:100vh;
+
+    background:#111;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    transition:.4s ease;
+
+    border-left:1px solid rgba(255,255,255,.08);
+
+}
+
+.nav.active{
+
+    right:0;
+
+}
+
+.nav-links{
+
+    flex-direction:column;
+
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    font-size:20px;
+
+}
+
+}
+
+/* ================= Small Phones ================= */
+
+@media(max-width:480px){
+
+.logo h2{
+
+    font-size:26px;
+
+}
+
+.nav{
+
+    width:220px;
+
+}
+
+.nav-links a{
+
+    font-size:18px;
+
+}
+
+}

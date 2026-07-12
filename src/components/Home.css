@@ -1,0 +1,245 @@
+.home {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 120px 8%;
+}
+
+/* ================= Background Image ================= */
+
+.home-image {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.home-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    filter: brightness(60%);
+    opacity: 0.35;
+
+    animation: zoom 18s ease-in-out infinite alternate;
+}
+
+/* Dark Overlay */
+
+.home-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* ================= Content ================= */
+
+.home-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 900px;
+    width: 100%;
+
+    text-align: center;
+}
+
+.intro {
+    color: #d1d5db;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.home-content h1 {
+    font-size: 65px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #d1d5db;
+    font-size: 18px;
+    line-height: 1.8;
+
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+/* ================= Buttons ================= */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.btn,
+.btn-outline {
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn {
+    background: white;
+    color: black;
+}
+
+.btn:hover {
+    background: #e5e5e5;
+    transform: translateY(-4px);
+}
+
+.btn-outline {
+    border: 1px solid #555;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: #222;
+    transform: translateY(-4px);
+}
+
+/* ================= Social Icons ================= */
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.socials a {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    border: 1px solid #333;
+
+    background: #111;
+    color: white;
+
+    font-size: 24px;
+
+    transition: all .3s ease;
+}
+
+.socials a:hover {
+    background: white;
+    color: black;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(255,255,255,.15);
+}
+
+/* ================= Animation ================= */
+
+@keyframes zoom {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 992px) {
+
+    .home-content h1 {
+        font-size: 60px;
+    }
+
+    .description {
+        font-size: 17px;
+    }
+
+    .home-image img {
+        opacity: .18;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .home {
+        padding: 100px 6%;
+    }
+
+    .home-content h1 {
+        font-size: 44px;
+    }
+
+    .intro {
+        font-size: 18px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn,
+    .btn-outline {
+        width: 250px;
+        text-align: center;
+    }
+
+    .socials {
+        gap: 15px;
+    }
+
+    .socials a {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .buttons {
+        width: 100%;
+    }
+
+    .btn,
+    .btn-outline {
+        width: 100%;
+    }
+
+}

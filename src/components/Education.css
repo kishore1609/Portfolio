@@ -1,0 +1,323 @@
+/* ===========================
+   Education Section
+=========================== */
+
+.education {
+    padding: 100px 8%;
+    background: #000;
+    color: #fff;
+}
+
+.education-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title {
+    color: #bdbdbd;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.education-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.education-header p {
+    color: #bdbdbd;
+    font-size: 18px;
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.education-card {
+
+    background: rgba(255,255,255,.05);
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    transition: .35s ease;
+
+    overflow: hidden;
+
+}
+
+.education-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: rgba(255,255,255,.18);
+
+    box-shadow: 0 15px 35px rgba(255,255,255,.08);
+
+}
+
+/* ===========================
+   Top
+=========================== */
+
+.edu-top {
+
+    display: flex;
+
+    gap: 20px;
+
+    align-items: flex-start;
+
+}
+
+/* ===========================
+   Icon
+=========================== */
+
+.edu-icon{
+
+    width:65px;
+    height:65px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.08);
+
+    color:#fff;
+
+    font-size:26px;
+
+    flex-shrink:0;
+
+    transition:.3s;
+
+}
+
+.education-card:hover .edu-icon{
+
+    background:#fff;
+    color:#000;
+
+}
+
+/* ===========================
+   Content
+=========================== */
+
+.edu-top h3{
+
+    font-size:24px;
+
+    margin-bottom:15px;
+
+    line-height:1.4;
+
+}
+
+.college{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#d1d5db;
+
+    margin-bottom:10px;
+
+}
+
+.college svg{
+
+    color:#fff;
+
+}
+
+.edu-top p{
+
+    color:#bdbdbd;
+
+    line-height:1.8;
+
+}
+
+/* ===========================
+   Bottom
+=========================== */
+
+.edu-bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:30px;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.year{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#d1d5db;
+
+}
+
+.badge{
+
+    background:#fff;
+
+    color:#000;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+.education{
+
+    padding:80px 6%;
+
+}
+
+.education-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.education-header h2{
+
+    font-size:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.education{
+
+    padding:70px 5%;
+
+}
+
+.education-header h2{
+
+    font-size:34px;
+
+}
+
+.education-header p{
+
+    font-size:16px;
+
+}
+
+.education-card{
+
+    padding:25px;
+
+}
+
+.edu-top{
+
+    flex-direction:column;
+
+}
+
+.edu-top h3{
+
+    font-size:22px;
+
+}
+
+.edu-bottom{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    align-items:flex-start;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.education-header h2{
+
+    font-size:30px;
+
+}
+
+.edu-icon{
+
+    width:55px;
+    height:55px;
+
+    font-size:22px;
+
+}
+
+.edu-top h3{
+
+    font-size:20px;
+
+}
+
+.badge{
+
+    font-size:13px;
+
+    padding:7px 15px;
+
+}
+
+}
