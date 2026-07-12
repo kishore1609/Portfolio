@@ -1,3 +1,5 @@
+/* ================= HOME ================= */
+
 .home {
     position: relative;
     min-height: 100vh;
@@ -17,6 +19,7 @@
     position: absolute;
     inset: 0;
     z-index: 1;
+    overflow: hidden;
 }
 
 .home-image img {
@@ -26,20 +29,20 @@
     object-fit: cover;
     object-position: center;
 
+    opacity: 0.9;
     filter: brightness(60%);
-    opacity: 0.35;
 
     animation: zoom 18s ease-in-out infinite alternate;
 }
 
-/* Dark Overlay */
+/* Overlay */
 
 .home-image::after {
     content: "";
     position: absolute;
     inset: 0;
 
-    background: rgba(0, 0, 0, 0.45);
+    background: rgba(0, 0, 0, 0.25);
 }
 
 /* ================= Content ================= */
@@ -61,10 +64,12 @@
 }
 
 .home-content h1 {
-    font-size: 65px;
+    font-size: 68px;
     font-weight: 700;
     line-height: 1.1;
     margin-bottom: 25px;
+
+    color: #fff;
 }
 
 .description {
@@ -87,31 +92,31 @@
 
 .btn,
 .btn-outline {
-    padding: 15px 30px;
+    padding: 15px 32px;
     border-radius: 50px;
     text-decoration: none;
     font-weight: 600;
-    transition: .3s;
+    transition: .3s ease;
 }
 
 .btn {
-    background: white;
-    color: black;
+    background: #fff;
+    color: #000;
 }
 
 .btn:hover {
     background: #e5e5e5;
-    transform: translateY(-4px);
+    transform: translateY(-5px);
 }
 
 .btn-outline {
-    border: 1px solid #555;
-    color: white;
+    border: 1px solid rgba(255,255,255,.4);
+    color: #fff;
 }
 
 .btn-outline:hover {
-    background: #222;
-    transform: translateY(-4px);
+    background: rgba(255,255,255,.12);
+    transform: translateY(-5px);
 }
 
 /* ================= Social Icons ================= */
@@ -123,6 +128,7 @@
 }
 
 .socials a {
+
     width: 55px;
     height: 55px;
 
@@ -131,115 +137,197 @@
     align-items: center;
 
     border-radius: 50%;
-    border: 1px solid #333;
 
-    background: #111;
+    background: rgba(255,255,255,.08);
+
+    border: 1px solid rgba(255,255,255,.15);
+
     color: white;
 
-    font-size: 24px;
+    font-size: 22px;
 
-    transition: all .3s ease;
+    transition: .35s;
 }
 
 .socials a:hover {
+
     background: white;
     color: black;
 
     transform: translateY(-5px);
 
-    box-shadow: 0 10px 25px rgba(255,255,255,.15);
 }
 
 /* ================= Animation ================= */
 
 @keyframes zoom {
 
-    from {
-        transform: scale(1);
+    from{
+        transform:scale(1);
     }
 
-    to {
-        transform: scale(1.08);
+    to{
+        transform:scale(1.08);
     }
 
 }
 
 /* ================= Responsive ================= */
 
-@media (max-width: 992px) {
+@media (max-width:992px){
 
-    .home-content h1 {
-        font-size: 60px;
-    }
+.home{
 
-    .description {
-        font-size: 17px;
-    }
-
-    .home-image img {
-        opacity: .18;
-    }
+    padding:100px 6%;
 
 }
 
-@media (max-width: 768px) {
+.home-content h1{
 
-    .home {
-        padding: 100px 6%;
-    }
-
-    .home-content h1 {
-        font-size: 44px;
-    }
-
-    .intro {
-        font-size: 18px;
-    }
-
-    .description {
-        font-size: 16px;
-    }
-
-    .buttons {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .btn,
-    .btn-outline {
-        width: 250px;
-        text-align: center;
-    }
-
-    .socials {
-        gap: 15px;
-    }
-
-    .socials a {
-        width: 50px;
-        height: 50px;
-        font-size: 20px;
-    }
+    font-size:56px;
 
 }
 
-@media (max-width: 480px) {
+.description{
 
-    .home-content h1 {
-        font-size: 34px;
-    }
+    font-size:17px;
 
-    .description {
-        font-size: 15px;
-    }
+}
 
-    .buttons {
-        width: 100%;
-    }
+/* Keep image bright */
 
-    .btn,
-    .btn-outline {
-        width: 100%;
-    }
+.home-image img{
+
+    opacity:.85;
+    filter:brightness(100%);
+
+}
+
+.home-image::after{
+
+    background:rgba(0,0,0,.30);
+
+}
+
+}
+
+@media (max-width:768px){
+
+.home{
+
+    padding:90px 6%;
+
+}
+
+.home-content{
+
+    text-align:center;
+
+}
+
+.home-content h1{
+
+    font-size:44px;
+
+}
+
+.intro{
+
+    font-size:18px;
+
+}
+
+.description{
+
+    font-size:16px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.btn,
+.btn-outline{
+
+    width:240px;
+
+}
+
+.socials{
+
+    gap:15px;
+
+}
+
+.socials a{
+
+    width:50px;
+    height:50px;
+
+    font-size:20px;
+
+}
+
+/* Bright image on mobile */
+
+.home-image img{
+
+    opacity:.8;
+    filter:brightness(105%);
+
+}
+
+.home-image::after{
+
+    background:rgba(0,0,0,.35);
+
+}
+
+}
+
+@media (max-width:480px){
+
+.home{
+
+    padding:80px 5%;
+
+}
+
+.home-content h1{
+
+    font-size:36px;
+
+}
+
+.description{
+
+    font-size:15px;
+
+}
+
+.btn,
+.btn-outline{
+
+    width:100%;
+
+}
+
+.home-image img{
+
+    opacity:.75;
+    filter:brightness(110%);
+
+}
+
+.home-image::after{
+
+    background:rgba(0,0,0,.38);
+
+}
 
 }
