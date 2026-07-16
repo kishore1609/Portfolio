@@ -1,5 +1,5 @@
 import "./Home.css";
-import developer from "../assets/developer2.jpg";
+import developer from "../assets/developer4.jpg";
 import resume from "../assets/Kishore_S_resume.pdf";
 
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
